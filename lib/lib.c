@@ -4,5 +4,6 @@ int main()
 	printf("book registration module");
 	printf("book search module");
 	printf("book issue module");
+	printf("add book");
 	return 0;
 	}
